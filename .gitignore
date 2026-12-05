@@ -1,0 +1,24 @@
+# Terraform / OpenTofu
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Local variable files with real values
+*.auto.tfvars
+secrets.tfvars
+
+# Checkov / editors / OS
+results.sarif
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
