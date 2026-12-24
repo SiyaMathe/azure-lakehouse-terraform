@@ -74,6 +74,12 @@ resource "azurerm_storage_account" "this" {
     }
   }
 
+  # The lake is the one resource here that can't be rebuilt from code. Terraform refuses any
+  # plan that destroys or replaces it; remove this block deliberately to tear it down.
+  lifecycle {
+    prevent_destroy = true
+  }
+
   depends_on = [azurerm_role_assignment.cmk_crypto_user]
 }
 

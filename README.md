@@ -65,7 +65,7 @@ CI proves it without an Azure subscription: `fmt`, `validate`, plan-only tests a
 | Encryption | CMK (RSA-HSM 3072, auto-rotation) plus infrastructure (double) encryption |
 | Network isolation | Firewalls default to Deny; private endpoints for storage, Key Vault and the workspace; no public IPs on clusters; explicit NAT egress |
 | Least privilege | Access connector: Storage Blob Data Contributor on one account. Storage identity: Crypto Service Encryption User. UC grants by layer |
-| Data protection | Blob and container soft delete; Key Vault purge protection; GZRS by default |
+| Data protection | `prevent_destroy` on the lake storage account; blob and container soft delete; Key Vault purge protection; GZRS by default |
 | Audit | Diagnostic settings into Log Analytics for Key Vault, blob storage and Databricks |
 | Secure by default | Private workspace and geo-redundant storage are the defaults; dev opts out explicitly in `dev.tfvars` |
 
@@ -96,7 +96,8 @@ account admin for the Unity Catalog resources. The account-level groups `data-en
 `data-analysts` must exist (normally synced from Entra ID with SCIM).
 
 > **Cost:** the NAT gateway and private endpoints bill hourly even when idle, and HSM keys bill monthly.
-> Run `make destroy ENV=dev` when you're done.
+> Run `make destroy ENV=dev` when you're done. The lake storage account has `prevent_destroy`,
+> so remove its `lifecycle` block in `modules/storage/main.tf` first, deliberately.
 
 ## Design decisions
 
