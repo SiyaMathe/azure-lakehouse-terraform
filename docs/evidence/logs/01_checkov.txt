@@ -1,0 +1,17 @@
+$ checkov -d . --framework terraform --compact
+
+terraform scan results:
+Passed checks: 78, Failed checks: 0, Skipped checks: 9
+
+Skipped checks (each documented with a reason next to the resource):
+  CKV_AZURE_189   module.key_vault.azurerm_key_vault.this
+  CKV_AZURE_33    module.storage.azurerm_storage_account.this
+  CKV2_AZURE_21   module.storage.azurerm_storage_container.layers["silver"]
+  CKV2_AZURE_21   module.storage.azurerm_storage_container.layers["bronze"]
+  CKV2_AZURE_21   module.storage.azurerm_storage_container.layers["gold"]
+  CKV2_AZURE_21   module.storage.azurerm_storage_container.layers["unity-catalog"]
+  CKV2_AZURE_48   module.databricks.azurerm_databricks_workspace.this
+  CKV2_AZURE_31   module.networking.azurerm_subnet.databricks["container"]
+  CKV2_AZURE_31   module.networking.azurerm_subnet.databricks["host"]
+
+Failed checks: none

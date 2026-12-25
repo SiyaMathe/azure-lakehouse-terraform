@@ -1,0 +1,53 @@
+$ checkov -d . --framework terraform --compact   # passed checks, by rule
+
+  CKV2_AZURE_1    x1  Ensure storage for critical data are encrypted with Customer Managed Key
+  CKV2_AZURE_31   x1  Ensure VNET subnet is configured with a Network Security Group (NSG)
+  CKV2_AZURE_32   x1  Ensure private endpoint is configured to key vault
+  CKV2_AZURE_33   x1  Ensure storage account is configured with private endpoint
+  CKV2_AZURE_38   x1  Ensure soft-delete is enabled on Azure storage account
+  CKV2_AZURE_40   x1  Ensure storage account is not configured with Shared Key authorization
+  CKV2_AZURE_41   x1  Ensure storage account is configured with SAS expiration policy
+  CKV2_AZURE_47   x1  Ensure storage account is configured without blob anonymous access
+  CKV2_AZURE_8    x4  Ensure the storage container storing the activity logs is not publicly accessible
+  CKV_AZURE_10    x2  Ensure that SSH access is restricted from the internet
+  CKV_AZURE_109   x1  Ensure that key vault allows firewall rules settings
+  CKV_AZURE_110   x1  Ensure that key vault enables purge protection
+  CKV_AZURE_111   x1  Ensure that key vault enables soft delete
+  CKV_AZURE_112   x1  Ensure that key vault key is backed by HSM
+  CKV_AZURE_158   x1  Ensure Databricks Workspace data plane to control plane communication happens over private link
+  CKV_AZURE_160   x2  Ensure that HTTP (port 80) access is restricted from the internet
+  CKV_AZURE_182   x1  Ensure that VNET has at least 2 connected DNS Endpoints
+  CKV_AZURE_183   x1  Ensure that VNET uses local DNS addresses
+  CKV_AZURE_190   x1  Ensure that Storage blobs restrict public access
+  CKV_AZURE_206   x1  Ensure that Storage Accounts use replication
+  CKV_AZURE_244   x1  Avoid the use of local users for Azure Storage unless necessary
+  CKV_AZURE_252   x2  Ensure that CIFS (UDP port 445) access is restricted from the internet
+  CKV_AZURE_253   x2  Ensure that FTP (TCP port 21) access is restricted from the internet
+  CKV_AZURE_254   x2  Ensure that FTP-Data (TCP port 20) access is restricted from the internet
+  CKV_AZURE_255   x2  Ensure that ICMP access is restricted from the internet
+  CKV_AZURE_256   x2  Ensure that MSQL (TCP port 4333) access is restricted from the internet
+  CKV_AZURE_257   x2  Ensure that MySQL (TCP port 3306) access is restricted from the internet
+  CKV_AZURE_258   x2  Ensure that NetBIOS Name Service (UDP port 137) access is restricted from the internet
+  CKV_AZURE_259   x2  Ensure that NetBIOS Datagram Service (UDP port 138) access is restricted from the internet
+  CKV_AZURE_260   x2  Ensure that DNS (TCP port 53) access is restricted from the internet
+  CKV_AZURE_261   x2  Ensure that DNS (UDP port 53) access is restricted from the internet
+  CKV_AZURE_262   x2  Ensure that PostgreSQL (TCP port 5432) access is restricted from the internet
+  CKV_AZURE_263   x2  Ensure that SMTP (TCP port 25) access is restricted from the internet
+  CKV_AZURE_264   x2  Ensure that SQL Server (TCP port 1433) access is restricted from the internet
+  CKV_AZURE_265   x2  Ensure that SQL Server Browser (UDP port 1434) access is restricted from the internet
+  CKV_AZURE_266   x2  Ensure that Telnet (TCP port 23) access is restricted from the internet
+  CKV_AZURE_267   x2  Ensure that VNC Listener (TCP port 5500) access is restricted from the internet
+  CKV_AZURE_268   x2  Ensure that VNC Server (TCP port 5900) access is restricted from the internet
+  CKV_AZURE_269   x2  Ensure that Windows RPC (TCP port 135) access is restricted from the internet
+  CKV_AZURE_270   x2  Ensure that SMB (TCP port 445) access is restricted from the internet
+  CKV_AZURE_3     x1  Ensure that 'enable_https_traffic_only' is enabled
+  CKV_AZURE_34    x4  Ensure that 'Public access level' is set to Private for blob containers
+  CKV_AZURE_35    x1  Ensure default network access rule for Storage Accounts is set to deny
+  CKV_AZURE_36    x1  Ensure 'Trusted Microsoft Services' is enabled for Storage Account access
+  CKV_AZURE_40    x1  Ensure that the expiration date is set on all keys
+  CKV_AZURE_42    x1  Ensure the key vault is recoverable
+  CKV_AZURE_44    x1  Ensure Storage Account is using the latest version of TLS encryption
+  CKV_AZURE_77    x2  Ensure that UDP Services are restricted from the Internet 
+  CKV_AZURE_9     x2  Ensure that RDP access is restricted from the internet
+
+  49 distinct rules, 78 passed checks

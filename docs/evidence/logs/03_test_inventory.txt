@@ -1,0 +1,14 @@
+$ grep -n "^run " tests/*.tftest.hcl   # the 13 mock-provider plan tests
+tests/key_vault.tftest.hcl:94:run "vault_uses_rbac_purge_protection_and_hsm_keys" {
+tests/key_vault.tftest.hcl:126:run "rejects_invalid_vault_name" {
+tests/networking_databricks.tftest.hcl:83:run "network_supports_secure_cluster_connectivity" {
+tests/networking_databricks.tftest.hcl:116:run "rejects_databricks_subnet_smaller_than_26" {
+tests/networking_databricks.tftest.hcl:133:run "workspace_is_premium_with_no_public_ip" {
+tests/root.tftest.hcl:98:run "dev_stack_plans_with_consistent_names" {
+tests/root.tftest.hcl:115:run "rejects_unknown_environment" {
+tests/storage.tftest.hcl:97:run "storage_is_adls_gen2_and_locked_down" {
+tests/storage.tftest.hcl:149:run "allowing_an_ip_opens_only_the_firewall_rule" {
+tests/storage.tftest.hcl:168:run "rejects_invalid_storage_name" {
+tests/storage.tftest.hcl:179:run "rejects_unknown_replication_type" {
+tests/unity_catalog.tftest.hcl:18:run "catalog_schemas_and_least_privilege_grants" {
+tests/unity_catalog.tftest.hcl:46:run "rejects_missing_layer_container" {
